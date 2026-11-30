@@ -107,8 +107,16 @@ L = {
  "l.f10.t": ("Corta lo que sobra", "Cut what you don't need"),
  "l.f10.p": ("Quita cualquier trozo de tu extended con el ratón o los huecos sin sonido con un clic. La línea de tiempo tiene rejilla de tiempos estilo DJ, onda por colores, minimapa y zoom hasta el milisegundo.", "Remove any part of your extended with the mouse, or silent gaps with one click. The timeline has a DJ-style beat grid, colour waveform, minimap and millisecond zoom."),
  "l.first.title": ("Antes de empezar", "Before you start"),
- "l.first.p": ("La app pesa unos 170 MB. La primera vez descarga su motor de IA, una sola vez: unos 2,2 GB en calidad alta o 1,6 GB en calidad rápida. Después funciona sin internet. Cada canción analizada guarda sus pistas (80–150 MB) hasta que la quitas de la biblioteca, y en Ajustes puedes desinstalar el motor.", "The app is about 170 MB. The first time it downloads its AI engine, once: about 2.2 GB in high quality or 1.6 GB in fast quality. After that it works offline. Each analysed song keeps its stems (80–150 MB) until you remove it from the library, and in Settings you can uninstall the engine."),
- "l.first.p2": ("En un Windows sin tarjeta gráfica el análisis tarda más: elige la calidad rápida en Ajustes.", "On a Windows PC without a graphics card analysis takes longer: choose fast quality in Settings."),
+ "l.first.p": ("La app pesa unos 170 MB. Al abrirla detecta tu equipo (Mac Apple Silicon, GPU NVIDIA CUDA o solo procesador) para recomendar la mejor calidad y descarga su motor de IA una sola vez: unos 1,5 GB en rápida o 2,1 GB en alta (algo más si instala CUDA para NVIDIA). Después funciona sin internet. Cada canción analizada guarda sus pistas (80–150 MB) hasta que la quitas de la biblioteca.", "The app is about 170 MB. On first launch it detects your hardware (Apple Silicon, NVIDIA CUDA GPU or CPU-only) to recommend the best mode and downloads its AI engine once: about 1.5 GB in fast mode or 2.1 GB in high quality (a bit more when installing NVIDIA CUDA). After that it works offline. Each analysed song keeps its stems (80–150 MB) until you remove it."),
+ "l.first.p2": ("En equipos sin GPU compatible (Windows con AMD/Intel o Mac Intel), Alargo selecciona automáticamente el modo Rápida para no ralentizar el análisis.", "On systems without a compatible GPU (Windows with AMD/Intel or Intel Mac), Alargo automatically selects Fast mode to keep analysis snappy."),
+ "l.req.title": ("Requisitos y tiempos por canción", "Requirements and time per song"),
+ "l.req.min": ("Requisitos mínimos: macOS 12+ o Windows 10/11 (64 bits), 8 GB de RAM (16 GB recomendados) y 4 GB libres de disco. Alargo detecta tu hardware al abrir.", "Minimum requirements: macOS 12+ or Windows 10/11 (64-bit), 8 GB RAM (16 GB recommended) and 4 GB free disk space. Alargo detects your hardware automatically."),
+ "l.req.nv": ("Windows con GPU NVIDIA (GTX 1060 / 1660 / RTX, ≥ 4 GB VRAM)", "Windows with NVIDIA GPU (GTX 1060 / 1660 / RTX, ≥ 4 GB VRAM)"),
+ "l.req.nv.t": ("~45–90 s (Alta) · ~15–30 s (Rápida)", "~45–90 s (High) · ~15–30 s (Fast)"),
+ "l.req.mac": ("Mac con chip Apple Silicon (M1, M2, M3, M4, M5)", "Mac with Apple Silicon (M1, M2, M3, M4, M5)"),
+ "l.req.mac.t": ("~3–4 min (Alta) · ~30–60 s (Rápida)", "~3–4 min (High) · ~30–60 s (Fast)"),
+ "l.req.cpu": ("PC sin NVIDIA (AMD / Intel / solo procesador) o Mac Intel", "PC without NVIDIA (AMD / Intel / CPU-only) or Intel Mac"),
+ "l.req.cpu.t": ("~3–8 min (Rápida recomendada) · ~15–40 min (Alta)", "~3–8 min (Fast recommended) · ~15–40 min (High)"),
 }
 for k, (e, n) in L.items(): add(k, e, n)
 
@@ -334,6 +342,15 @@ t += f'''        <div class="hero">
           {I('l.first.title','h2','',' id="h-first"')}
           {I('l.first.p','p','why',' style="margin-top:0"')}
           {I('l.first.p2','p','why')}
+        </section>
+        <section aria-labelledby="h-req">
+          {I('l.req.title','h2','',' id="h-req"')}
+          {I('l.req.min','p','why',' style="margin-top:0;margin-bottom:1rem"')}
+          <table class="dl"><tbody>
+            <tr><td>{I('l.req.nv')}</td><td>{I('l.req.nv.t')}</td></tr>
+            <tr><td>{I('l.req.mac')}</td><td>{I('l.req.mac.t')}</td></tr>
+            <tr><td>{I('l.req.cpu')}</td><td>{I('l.req.cpu.t')}</td></tr>
+          </tbody></table>
         </section>
 '''
 t += dl_table("alargo")

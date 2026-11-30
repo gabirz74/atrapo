@@ -74,8 +74,17 @@
         </section>
         <section aria-labelledby="h-first">
           <h2 data-i18n="l.first.title" id="h-first">Antes de empezar</h2>
-          <p class="why" data-i18n="l.first.p" style="margin-top:0">La app pesa unos 170 MB. La primera vez descarga su motor de IA, una sola vez: unos 2,2 GB en calidad alta o 1,6 GB en calidad rápida. Después funciona sin internet. Cada canción analizada guarda sus pistas (80–150 MB) hasta que la quitas de la biblioteca, y en Ajustes puedes desinstalar el motor.</p>
-          <p class="why" data-i18n="l.first.p2">En un Windows sin tarjeta gráfica el análisis tarda más: elige la calidad rápida en Ajustes.</p>
+          <p class="why" data-i18n="l.first.p" style="margin-top:0">La app pesa unos 170 MB. Al abrirla detecta tu equipo (Mac Apple Silicon, GPU NVIDIA CUDA o solo procesador) para recomendar la mejor calidad y descarga su motor de IA una sola vez: unos 1,5 GB en rápida o 2,1 GB en alta (algo más si instala CUDA para NVIDIA). Después funciona sin internet. Cada canción analizada guarda sus pistas (80–150 MB) hasta que la quitas de la biblioteca.</p>
+          <p class="why" data-i18n="l.first.p2">En equipos sin GPU compatible (Windows con AMD/Intel o Mac Intel), Alargo selecciona automáticamente el modo Rápida para no ralentizar el análisis.</p>
+        </section>
+        <section aria-labelledby="h-req">
+          <h2 data-i18n="l.req.title" id="h-req">Requisitos y tiempos por canción</h2>
+          <p class="why" data-i18n="l.req.min" style="margin-top:0;margin-bottom:1rem">Requisitos mínimos: macOS 12+ o Windows 10/11 (64 bits), 8 GB de RAM (16 GB recomendados) y 4 GB libres de disco. Alargo detecta tu hardware al abrir.</p>
+          <table class="dl"><tbody>
+            <tr><td><span data-i18n="l.req.nv">Windows con GPU NVIDIA (GTX 1060 / 1660 / RTX, ≥ 4 GB VRAM)</span></td><td><span data-i18n="l.req.nv.t">~45–90 s (Alta) · ~15–30 s (Rápida)</span></td></tr>
+            <tr><td><span data-i18n="l.req.mac">Mac con chip Apple Silicon (M1, M2, M3, M4, M5)</span></td><td><span data-i18n="l.req.mac.t">~3–4 min (Alta) · ~30–60 s (Rápida)</span></td></tr>
+            <tr><td><span data-i18n="l.req.cpu">PC sin NVIDIA (AMD / Intel / solo procesador) o Mac Intel</span></td><td><span data-i18n="l.req.cpu.t">~3–8 min (Rápida recomendada) · ~15–40 min (Alta)</span></td></tr>
+          </tbody></table>
         </section>
         <section id="descargas" aria-labelledby="h-dl">
           <h2 data-i18n="dl.title" id="h-dl">Descargas</h2>
