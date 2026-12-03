@@ -1,21 +1,21 @@
 {
-  "version": "2.1.2",
+  "version": "2.2.0",
   "date": "2026-12-03",
   "downloads": {
     "mac-arm64": {
-      "url": "https://github.com/gabirz74/alargo/releases/download/v2.1.2/Alargo-2.1.2-mac-arm64.dmg",
-      "size": 174299961,
-      "sha256": "50bf7f7a8778a263ce561a9a935bfb99189c018cf55b71470cce2f5640bd5e2f"
+      "url": "https://github.com/gabirz74/alargo/releases/download/v2.2.0/Alargo-2.2.0-mac-arm64.dmg",
+      "size": 174306973,
+      "sha256": "7bcec437eae90a80878da8ee0d08374c17b66ddf98d7f20ccb0a4ea29de91484"
     },
     "mac-x64": {
-      "url": "https://github.com/gabirz74/alargo/releases/download/v2.1.2/Alargo-2.1.2-mac-x64.dmg",
-      "size": 182931547,
-      "sha256": "344b8e4752d0c9a35f1634adb8c4116de586fc512cc69471794e245ed4c72572"
+      "url": "https://github.com/gabirz74/alargo/releases/download/v2.2.0/Alargo-2.2.0-mac-x64.dmg",
+      "size": 182940552,
+      "sha256": "9675a77d57bd1e3d70a6f8b42a45b5e9389e6bc6981474f002b417bc9f94fece"
     },
     "win-x64": {
-      "url": "https://github.com/gabirz74/alargo/releases/download/v2.1.2/Alargo-Setup-2.1.2.exe",
-      "size": 157397335,
-      "sha256": "eceb13a16f87f681d8f2f28973ed4f8df67c0cca3c6230338e40cfa62196906c"
+      "url": "https://github.com/gabirz74/alargo/releases/download/v2.2.0/Alargo-Setup-2.2.0.exe",
+      "size": 157400469,
+      "sha256": "50edd5bebfbd99f7984af3ee0c2f5470d7c79d9c1bbe42da92247fa7bc662f30"
     }
   }
 }
